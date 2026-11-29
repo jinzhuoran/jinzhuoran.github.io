@@ -306,38 +306,32 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
 
 * *2017.09 - 2021.06*, B.E., School of Software Engineering, Northeastern University.
 
-# 🌍 Visitors
-
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsvectormap@1.7.0/dist/jsvectormap.min.css">
 <style>
-  #visitor-panel { max-width: 44rem; }
-  #visitor-panel .visitor-totals { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin: 0 0 1rem; }
-  #visitor-panel dt { font-size: .8em; font-weight: normal; color: #536675; }
-  #visitor-panel dd { margin: .15rem 0 0; font-size: 1.5em; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.2; }
-  #visitor-panel .visitor-frame { position: relative; overflow: hidden; background: #f6f9fc; border: 1px solid #dce5ec; border-radius: .45rem; }
-  #visitor-map { width: 100%; height: clamp(200px, 41vw, 330px); }
-  #visitor-panel .visitor-controls { position: absolute; top: .6rem; left: .6rem; display: grid; gap: 3px; }
+  #visitor-panel { width: 50%; max-width: 24rem; margin: 2.5rem auto 1rem; text-align: center; }
+  #visitor-panel .visitor-frame { position: relative; }
+  #visitor-map { width: 100%; aspect-ratio: 2 / 1; }
+  #visitor-panel .visitor-controls { position: absolute; top: 0; left: 0; display: grid; gap: 2px; }
   #visitor-panel .visitor-controls[hidden] { display: none; }
-  #visitor-panel button { width: 2rem; height: 2rem; padding: 0; background: white; color: #365971; border: 1px solid #c9d7e2; border-radius: .25rem; font: 600 1.1rem/1 sans-serif; cursor: pointer; }
+  #visitor-panel button { width: 1.5rem; height: 1.5rem; padding: 0; background: white; color: #365971; border: 1px solid #c9d7e2; border-radius: .25rem; font: 1rem/1 sans-serif; cursor: pointer; }
   #visitor-panel button:hover, #visitor-panel button:focus-visible { border-color: #42749b; }
-  #visitor-panel .visitor-note { margin: .5rem 0 0; font-size: .8em; color: #536675; }
+  #visitor-panel .visitor-note { margin: .35rem 0 0; color: #536675; font-size: .75em; line-height: 1.5; font-variant-numeric: tabular-nums; }
+  #visitor-panel .visitor-note:empty { margin: 0; }
+  #visitor-panel .visitor-note a { color: inherit; }
+  @media (max-width: 640px) { #visitor-panel { width: 100%; max-width: 21rem; } }
 </style>
 
-<div id="visitor-panel" markdown="0">
-  <dl class="visitor-totals">
-    <div><dt>Total page views</dt><dd id="visitor-views">—</dd></div>
-    <div><dt>Recent countries / regions</dt><dd id="visitor-countries">—</dd></div>
-  </dl>
-  <div class="visitor-frame">
+<footer id="visitor-panel" markdown="0">
+  <div class="visitor-frame" id="-visitors">
     <div id="visitor-map" role="group" aria-label="Interactive world map of recent page views"></div>
     <div class="visitor-controls" hidden>
       <button type="button" id="visitor-zoom-in" aria-label="Zoom in">+</button>
       <button type="button" id="visitor-zoom-out" aria-label="Zoom out">−</button>
     </div>
   </div>
-  <p class="visitor-note" id="visitor-detail" aria-live="polite">Drag to pan or select a country or region to see recent page views.</p>
-  <p class="visitor-note"><span id="visitor-period"></span><a href="https://www.stats4u.net/en/live/9913673967">Visitor statistics</a> · <a href="https://info.flagcounter.com/XS2j">Earlier statistics</a></p>
-</div>
+  <p class="visitor-note"><a href="https://www.stats4u.net/en/live/9913673967">Page views <span id="visitor-views">—</span></a> · <span id="visitor-period">Recent countries/regions <span id="visitor-countries">—</span></span> · <a href="https://info.flagcounter.com/XS2j">Archive</a></p>
+  <p class="visitor-note" id="visitor-detail" aria-live="polite"></p>
+</footer>
 
 <script defer src="https://cdn.jsdelivr.net/npm/jsvectormap@1.7.0/dist/jsvectormap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/jsvectormap@1.7.0/dist/maps/world.js"></script>
@@ -404,14 +398,14 @@ document.addEventListener("DOMContentLoaded", function () {
       capped = stats.countries.length >= 100;
       document.getElementById("visitor-views").textContent = format.format(stats.totals.all);
       document.getElementById("visitor-countries").textContent = format.format(hits.size) + (capped ? "+" : "");
-      document.getElementById("visitor-period").textContent = "Map period " + stats.from + " – " + stats.to + " · ";
+      document.getElementById("visitor-period").title = stats.from + " – " + stats.to;
       if (map) {
         const colors = {};
         for (const code of hits.keys()) colors[code] = "#497fa6";
         map.series.regions[0].setAttributes(colors);
       }
     } catch {
-      document.getElementById("visitor-period").textContent = "Live counts unavailable · ";
+      detail.textContent = "Live counts unavailable.";
     }
   }
 
