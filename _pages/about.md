@@ -308,6 +308,126 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
 
 # 🌍 Visitors
 
-<a href="https://info.flagcounter.com/XS2j">
-  <img src="https://s05.flagcounter.com/map/XS2j/size_m/txt_494E52/border_FFFFFF/pageviews_1/viewers_3/flags_0/" alt="World map of visitor locations and total page views. Open detailed visitor statistics." loading="eager" decoding="async">
-</a>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsvectormap@1.7.0/dist/jsvectormap.min.css">
+<style>
+  #visitor-panel { max-width: 44rem; }
+  #visitor-panel .visitor-totals { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin: 0 0 1rem; }
+  #visitor-panel dt { font-size: .8em; font-weight: normal; color: #536675; }
+  #visitor-panel dd { margin: .15rem 0 0; font-size: 1.5em; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.2; }
+  #visitor-panel .visitor-frame { position: relative; overflow: hidden; background: #f6f9fc; border: 1px solid #dce5ec; border-radius: .45rem; }
+  #visitor-map { width: 100%; height: clamp(200px, 41vw, 330px); }
+  #visitor-panel .visitor-controls { position: absolute; top: .6rem; left: .6rem; display: grid; gap: 3px; }
+  #visitor-panel .visitor-controls[hidden] { display: none; }
+  #visitor-panel button { width: 2rem; height: 2rem; padding: 0; background: white; color: #365971; border: 1px solid #c9d7e2; border-radius: .25rem; font: 600 1.1rem/1 sans-serif; cursor: pointer; }
+  #visitor-panel button:hover, #visitor-panel button:focus-visible { border-color: #42749b; }
+  #visitor-panel .visitor-note { margin: .5rem 0 0; font-size: .8em; color: #536675; }
+</style>
+
+<div id="visitor-panel" markdown="0">
+  <dl class="visitor-totals">
+    <div><dt>Total page views</dt><dd id="visitor-views">—</dd></div>
+    <div><dt>Recent countries / regions</dt><dd id="visitor-countries">—</dd></div>
+  </dl>
+  <div class="visitor-frame">
+    <div id="visitor-map" role="group" aria-label="Interactive world map of recent page views"></div>
+    <div class="visitor-controls" hidden>
+      <button type="button" id="visitor-zoom-in" aria-label="Zoom in">+</button>
+      <button type="button" id="visitor-zoom-out" aria-label="Zoom out">−</button>
+    </div>
+  </div>
+  <p class="visitor-note" id="visitor-detail" aria-live="polite">Drag to pan or select a country or region to see recent page views.</p>
+  <p class="visitor-note"><span id="visitor-period"></span><a href="https://www.stats4u.net/en/live/9913673967">Visitor statistics</a> · <a href="https://info.flagcounter.com/XS2j">Earlier statistics</a></p>
+</div>
+
+<script defer src="https://cdn.jsdelivr.net/npm/jsvectormap@1.7.0/dist/jsvectormap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/jsvectormap@1.7.0/dist/maps/world.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const counter = "9913673967";
+  const detail = document.getElementById("visitor-detail");
+  const names = new Intl.DisplayNames(["en"], { type: "region" });
+  const format = new Intl.NumberFormat("en");
+  let hits = null;
+  let capped = false;
+  let map;
+
+  function describe(code) {
+    if (!/^[A-Z]{2}$/.test(code)) return "Regional counts unavailable";
+    const name = names.of(code);
+    if (!hits || (capped && !hits.has(code))) return name + " · Counts unavailable";
+    const count = hits.get(code) || 0;
+    return name + " · " + format.format(count) + (count === 1 ? " recent view" : " recent views");
+  }
+
+  try {
+    map = new jsVectorMap({
+      selector: "#visitor-map",
+      map: "world",
+      backgroundColor: "transparent",
+      draggable: true,
+      zoomOnScroll: false,
+      zoomInButton: "#visitor-zoom-in",
+      zoomOutButton: "#visitor-zoom-out",
+      regionStyle: {
+        initial: { fill: "#d9e3eb", stroke: "#fff", strokeWidth: .7 },
+        hover: { fill: "#86acc6" }
+      },
+      series: { regions: [{ attribute: "fill" }] },
+      onRegionTooltipShow: function (event, tooltip, code) { tooltip.text(describe(code)); },
+      onRegionClick: function (event, code) { detail.textContent = describe(code); }
+    });
+    document.querySelector("#visitor-panel .visitor-controls").hidden = false;
+    if (window.ResizeObserver) {
+      new ResizeObserver(function () { map.updateSize(); }).observe(document.getElementById("visitor-map"));
+    }
+  } catch {
+    document.querySelector("#visitor-panel .visitor-frame").hidden = true;
+    detail.textContent = "The interactive map could not be loaded.";
+  }
+
+  async function loadStats() {
+    try {
+      const response = await fetch("https://www.stats4u.net/live/" + counter + "/stats.json", {
+        cache: "no-store", signal: AbortSignal.timeout(10000)
+      });
+      if (!response.ok) throw new Error("Statistics unavailable");
+      const stats = await response.json();
+      if (!Number.isSafeInteger(stats.totals.all) || !Array.isArray(stats.countries)) {
+        throw new Error("Incomplete statistics");
+      }
+      hits = new Map();
+      for (const row of stats.countries) {
+        if (/^[A-Z]{2}$/.test(row.country_code) && row.country_code !== "XX" && row.hits > 0) {
+          hits.set(row.country_code, row.hits);
+        }
+      }
+      capped = stats.countries.length >= 100;
+      document.getElementById("visitor-views").textContent = format.format(stats.totals.all);
+      document.getElementById("visitor-countries").textContent = format.format(hits.size) + (capped ? "+" : "");
+      document.getElementById("visitor-period").textContent = "Map period " + stats.from + " – " + stats.to + " · ";
+      if (map) {
+        const colors = {};
+        for (const code of hits.keys()) colors[code] = "#497fa6";
+        map.series.regions[0].setAttributes(colors);
+      }
+    } catch {
+      document.getElementById("visitor-period").textContent = "Live counts unavailable · ";
+    }
+  }
+
+  if (location.hostname === "jinzhuoran.github.io") {
+    const beacon = new Image(1, 1);
+    beacon.referrerPolicy = "origin";
+    const fallback = setTimeout(loadOnce, 3000);
+    function loadOnce() {
+      clearTimeout(fallback);
+      beacon.onload = beacon.onerror = null;
+      loadStats();
+    }
+    beacon.onload = beacon.onerror = loadOnce;
+    beacon.src = "https://www.stats4u.net/c/" + counter + "-980.png?p=" + encodeURIComponent(location.origin + "/");
+  } else {
+    loadStats();
+  }
+});
+</script>
