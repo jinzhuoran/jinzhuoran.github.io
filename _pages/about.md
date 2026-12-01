@@ -56,7 +56,42 @@ My research aims to **advance intelligent agent systems by making them knowledge
 
 ## Selected Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/publication/plan.png' alt="The Physics of Multi-Turn Long-Horizon Planning" width="100%"></div></div>
+<style>
+  .paper-box-image .pub-figure { position: relative; width: 100%; max-width: 260px; }
+  .pub-figure .pub-art { display: block; width: 100%; height: auto; background: white; border: 1px solid #e0e1e2; }
+  .pub-figure .badge { top: .45rem; left: .55rem; margin: 0; padding: 0; background: transparent; color: #53575b; font-size: .66rem; }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .pub-figure:hover .pub-trace { animation: publication-trace 1.1s ease-out both; }
+    @keyframes publication-trace {
+      from { stroke-dasharray: 1; stroke-dashoffset: 1; }
+      to { stroke-dasharray: 1; stroke-dashoffset: 0; }
+    }
+  }
+</style>
+
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">arXiv 2026</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-plan-title pub-plan-desc">
+  <title id="pub-plan-title">PlanPhys · Skills compose into a plan</title>
+  <desc id="pub-plan-desc">Two starting items are needed for the blue recipe. Its intermediate product combines with another item to reach the goal. Gray branches indicate alternative recipes.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M58 73H104C130 73 128 121 158 121H184 M58 121H184 M58 180H100C131 180 129 121 158 121 M58 180H183 M184 121C231 121 218 83 256 83H285 M183 180H285 M285 83C328 83 322 132 358 132H416 M285 180C327 180 322 132 358 132H416" fill="none" stroke="#d6d8d9" stroke-width="2.4"/>
+    <path d="M58 73H98C132 73 126 121 158 121H184 M58 121H184 M184 121H258C296 121 298 146 333 146H349 M58 180H275C309 180 312 146 333 146H349 M349 146H416" fill="none" stroke="#0073ed" stroke-width="3" pathLength="1" class="pub-trace"/>
+    <rect x="51" y="66" width="14" height="14" fill="white" stroke="#191919" stroke-width="2"/>
+    <rect x="51" y="114" width="14" height="14" fill="white" stroke="#191919" stroke-width="2"/>
+    <rect x="51" y="173" width="14" height="14" fill="white" stroke="#191919" stroke-width="2"/>
+    <circle cx="183" cy="180" r="6" fill="white" stroke="#969a9e" stroke-width="1.7"/>
+    <circle cx="285" cy="83" r="6" fill="white" stroke="#969a9e" stroke-width="1.7"/>
+    <circle cx="285" cy="180" r="6" fill="white" stroke="#969a9e" stroke-width="1.7"/>
+    <circle cx="184" cy="121" r="9" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
+    <circle cx="349" cy="146" r="9" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
+    <rect x="408" y="138" width="16" height="16" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
+    <text x="56" y="226" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Items</text>
+    <text x="239" y="226" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Skill graph</text>
+    <text x="416" y="226" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Goal</text>
+  </g>
+</svg>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 [The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/pdf/2607.24720) \\
@@ -67,7 +102,40 @@ Tianyi Men, **Zhuoran Jin**, Kang Liu, Jun Zhao
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Survey</div><img src='images/publication/aee.png' alt="Agentic Environment Engineering" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">Survey</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-aee-title pub-aee-desc">
+  <title id="pub-aee-title">Agentic Environment Engineering · A closed interaction loop</title>
+  <desc id="pub-aee-desc">An agent acts on a modeled environment. Observations and rewards flow back to the agent, whose next action can change the environment again.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M119 112C159 48 241 47 307 78 M295 67L309 79L290 80" fill="none" stroke="#191919" stroke-width="2.4"/>
+    <path d="M277 124 L281 125 L286 127 L290 128 L295 130 L299 133 L304 136 L308 139 L312 143 L317 147 L321 151 L326 155 L330 159 L335 163 L339 168" fill="none" stroke="#191919" stroke-width="1.8"/>
+    <path d="M277 124 L283 119 L289 114 L295 110 L301 107 L307 105 L313 103 L320 102 L326 101 L332 101 L338 100 L344 99 L350 98 L356 96 L362 94" fill="none" stroke="#191919" stroke-width="1.8"/>
+    <path d="M289 114 L294 114 L298 115 L302 116 L307 118 L311 121 L316 124 L320 128 L325 132 L329 137 L333 142 L338 148 L342 153 L347 159 L351 164" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M286 127 L292 120 L298 115 L304 111 L310 108 L316 105 L322 105 L328 104 L334 105 L341 106 L347 106 L353 107 L359 106 L365 105 L371 103" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M301 107 L306 107 L310 108 L315 109 L319 111 L323 113 L328 116 L332 120 L337 125 L341 130 L346 135 L350 141 L354 147 L359 152 L363 158" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M295 130 L301 124 L307 118 L313 114 L319 111 L325 109 L331 108 L337 108 L343 109 L349 110 L355 112 L362 112 L368 112 L374 111 L380 109" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M313 103 L318 104 L322 105 L327 106 L331 108 L336 110 L340 114 L344 117 L349 121 L353 125 L358 130 L362 135 L367 140 L371 145 L375 149" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M304 136 L310 129 L316 124 L322 120 L328 116 L334 114 L340 114 L346 114 L352 114 L358 115 L364 116 L370 116 L376 116 L383 115 L389 113" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M326 101 L330 103 L334 105 L339 107 L343 109 L348 112 L352 114 L357 117 L361 120 L365 123 L370 126 L374 129 L379 132 L383 136 L388 139" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M312 143 L319 137 L325 132 L331 128 L337 125 L343 123 L349 121 L355 120 L361 120 L367 120 L373 119 L379 119 L385 118 L391 116 L397 114" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M338 100 L342 103 L347 106 L351 109 L355 112 L360 114 L364 116 L369 118 L373 119 L378 121 L382 122 L386 124 L391 125 L395 126 L400 128" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M321 151 L327 146 L333 142 L340 139 L346 135 L352 133 L358 130 L364 128 L370 126 L376 124 L382 122 L388 120 L394 118 L400 116 L406 113" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M350 98 L354 103 L359 106 L363 110 L368 112 L372 115 L376 116 L381 117 L385 118 L390 118 L394 118 L399 118 L403 118 L407 117 L412 117" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M330 159 L336 156 L342 153 L348 150 L354 147 L361 143 L367 140 L373 136 L379 132 L385 129 L391 125 L397 121 L403 118 L409 114 L415 111" fill="none" stroke="#969a9e" stroke-width="1"/>
+    <path d="M362 94 L366 99 L371 103 L375 106 L380 109 L384 111 L389 113 L393 114 L397 114 L402 113 L406 113 L411 112 L415 111 L420 110 L424 109" fill="none" stroke="#191919" stroke-width="1.8"/>
+    <path d="M339 168 L345 166 L351 164 L357 161 L363 158 L369 154 L375 149 L382 144 L388 139 L394 133 L400 128 L406 122 L412 117 L418 113 L424 109" fill="none" stroke="#191919" stroke-width="1.8"/>
+    <path d="M322 165C258 220 165 220 115 161" fill="none" stroke="#0073ed" stroke-width="3" pathLength="1" class="pub-trace"/>
+    <path d="M117 176L113 159L130 164" fill="none" stroke="#0073ed" stroke-width="3"/>
+    <circle cx="99" cy="133" r="24" fill="white" stroke="#191919" stroke-width="2.6"/>
+    <circle cx="99" cy="133" r="8" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
+    <text x="86" y="207" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Agent</text>
+    <text x="359" y="205" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Environment</text>
+    <text x="205" y="56" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Action</text>
+    <text x="218" y="236" text-anchor="middle" fill="#0073ed" font-family="Arial, sans-serif" font-size="17">Feedback</text>
+  </g>
+</svg>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 [Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application](https://arxiv.org/pdf/2606.12191) \\
@@ -78,7 +146,35 @@ Jiachun Li<sup>*</sup>, **Zhuoran Jin**<sup>*</sup>, Tianyi Men<sup>*</sup>, Yup
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/publication/omni.png' alt="Omni-Reward" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">ICLR 2026</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-omni-title pub-omni-desc">
+  <title id="pub-omni-title">Omni-Reward · Preferences condition a comparison</title>
+  <desc id="pub-omni-desc">Five input glyphs represent text, image, video, audio and 3D. A free-form criterion guides the comparison of candidates A and B. The highlighted A is an illustrative choice.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M94 61C139 61 128 135 176 135H208" fill="none" stroke="#d6d8d9" stroke-width="2"/>
+    <path d="M94 98C139 98 128 135 176 135H208" fill="none" stroke="#d6d8d9" stroke-width="2"/>
+    <path d="M94 135C139 135 128 135 176 135H208" fill="none" stroke="#d6d8d9" stroke-width="2"/>
+    <path d="M94 172C139 172 128 135 176 135H208" fill="none" stroke="#d6d8d9" stroke-width="2"/>
+    <path d="M94 209C139 209 128 135 176 135H208" fill="none" stroke="#d6d8d9" stroke-width="2"/>
+    <g transform="translate(71 61)"><path d="M-10 -7H10 M-10 0H10 M-10 7H4" fill="none" stroke="#191919" stroke-width="2"/></g>
+    <g transform="translate(71 98)"><rect x="-12" y="-9" width="24" height="18" fill="none" stroke="#191919" stroke-width="1.7"/><path d="M-10 6L-3 -1L2 4L6 -3L10 1" fill="none" stroke="#191919" stroke-width="1.5"/></g>
+    <g transform="translate(71 135)"><rect x="-12" y="-9" width="24" height="18" fill="none" stroke="#191919" stroke-width="1.7"/><path d="M-3 -5L5 0L-3 5Z" fill="#191919"/></g>
+    <g transform="translate(71 172)"><path d="M-12 0H-8L-5 -7L-1 8L3 -9L7 4L10 0H13" fill="none" stroke="#191919" stroke-width="2"/></g>
+    <g transform="translate(71 209)"><path d="M0 -11L11 -5V6L0 12L-11 6V-5Z M-11 -5L0 1L11 -5 M0 1V12" fill="none" stroke="#191919" stroke-width="1.7"/></g>
+    <path d="M224 72V112 M219 105L224 113L229 105" fill="none" stroke="#191919" stroke-width="2"/>
+    <text x="227" y="58" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Free-form criterion</text>
+    <path d="M224 112L247 135L224 158L201 135Z" fill="#191919"/>
+    <path d="M247 135H276C301 135 300 99 325 99H348 M276 135C301 135 300 177 325 177H348" fill="none" stroke="#969a9e" stroke-width="2"/>
+    <path d="M247 135H276C301 135 300 99 325 99H348" fill="none" stroke="#0073ed" stroke-width="3" pathLength="1" class="pub-trace"/>
+    <rect x="349" y="80" width="55" height="38" fill="#e6f2ff" stroke="#0073ed" stroke-width="2"/>
+    <text x="376" y="105" text-anchor="middle" fill="#0073ed" font-family="Arial, sans-serif" font-size="17">A</text>
+    <rect x="349" y="158" width="55" height="38" fill="white" stroke="#969a9e" stroke-width="1.7"/>
+    <text x="376" y="183" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">B</text>
+    <text x="378" y="232" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Candidates</text>
+  </g>
+</svg>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 [Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences](https://openreview.net/forum?id=9C4gVbPqSy) \\
@@ -89,7 +185,42 @@ Jiachun Li<sup>*</sup>, **Zhuoran Jin**<sup>*</sup>, Tianyi Men<sup>*</sup>, Yup
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/publication/mmrv.png' alt="MMR-V" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">ICLR 2026</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-mmrv-title pub-mmrv-desc">
+  <title id="pub-mmrv-title">MMR-V · Distant frames supply the evidence</title>
+  <desc id="pub-mmrv-desc">The black frame is the moment named by the question. Two non-adjacent blue frames provide evidence that must be connected to interpret it.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M33 98H446 M33 159H446" fill="none" stroke="#b4b7ba" stroke-width="1.4"/>
+    <rect x="35" y="106" width="54" height="45" fill="#e5f1ff" stroke="#0073ed" stroke-width="2.3"/>
+    <path d="M41 143L54 124L65 136L75 128L83 138" fill="none" stroke="#0073ed" stroke-width="1.6"/>
+    <circle cx="70" cy="117" r="3.4" fill="#0073ed" stroke="#0073ed" stroke-width="1"/>
+    <rect x="94" y="106" width="54" height="45" fill="#f6f6f6" stroke="#d6d8d9" stroke-width="1.3"/>
+    <path d="M100 143L113 126L124 136L134 128L142 138" fill="none" stroke="#bdc0c2" stroke-width="1.6"/>
+    <circle cx="128" cy="118" r="3.4" fill="#d6d8d9" stroke="#d6d8d9" stroke-width="1"/>
+    <rect x="153" y="106" width="54" height="45" fill="#f6f6f6" stroke="#d6d8d9" stroke-width="1.3"/>
+    <path d="M159 143L172 128L183 136L193 128L201 138" fill="none" stroke="#bdc0c2" stroke-width="1.6"/>
+    <circle cx="186" cy="119" r="3.4" fill="#d6d8d9" stroke="#d6d8d9" stroke-width="1"/>
+    <rect x="212" y="106" width="54" height="45" fill="#191919" stroke="#191919" stroke-width="1.3"/>
+    <text x="239" y="135" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="17">?</text>
+    <rect x="271" y="106" width="54" height="45" fill="#f6f6f6" stroke="#d6d8d9" stroke-width="1.3"/>
+    <path d="M277 143L290 126L301 136L311 128L319 138" fill="none" stroke="#bdc0c2" stroke-width="1.6"/>
+    <circle cx="302" cy="118" r="3.4" fill="#d6d8d9" stroke="#d6d8d9" stroke-width="1"/>
+    <rect x="330" y="106" width="54" height="45" fill="#e5f1ff" stroke="#0073ed" stroke-width="2.3"/>
+    <path d="M336 143L349 128L360 136L370 128L378 138" fill="none" stroke="#0073ed" stroke-width="1.6"/>
+    <circle cx="360" cy="119" r="3.4" fill="#0073ed" stroke="#0073ed" stroke-width="1"/>
+    <rect x="389" y="106" width="54" height="45" fill="#f6f6f6" stroke="#d6d8d9" stroke-width="1.3"/>
+    <path d="M395 143L408 124L419 136L429 128L437 138" fill="none" stroke="#bdc0c2" stroke-width="1.6"/>
+    <circle cx="418" cy="117" r="3.4" fill="#d6d8d9" stroke="#d6d8d9" stroke-width="1"/>
+    <path d="M62 102C71 51 198 38 237 101 M357 102C348 64 282 49 244 101" fill="none" stroke="#0073ed" stroke-width="3" pathLength="1" class="pub-trace"/>
+    <path d="M232 89L237 101L224 97 M246 89L244 101L257 97" fill="none" stroke="#0073ed" stroke-width="2"/>
+    <path d="M60 160V182 M239 160V200 M357 160V182" fill="none" stroke="#969a9e" stroke-width="1.5"/>
+    <text x="65" y="205" text-anchor="middle" fill="#0073ed" font-family="Arial, sans-serif" font-size="17">Evidence</text>
+    <text x="239" y="227" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Question frame</text>
+    <text x="357" y="205" text-anchor="middle" fill="#0073ed" font-family="Arial, sans-serif" font-size="17">Evidence</text>
+  </g>
+</svg>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 [MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos](https://openreview.net/forum?id=xk8EqWDPQw) \\
@@ -100,7 +231,36 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='images/publication/rwku.png' alt="RWKU" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">NeurIPS 2024</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-rwku-title pub-rwku-desc">
+  <title id="pub-rwku-title">RWKU · Probe the target and its neighbors</title>
+  <desc id="pub-rwku-desc">A dashed node marks the knowledge targeted for forgetting. Probes test the target and neighboring knowledge separately to measure both forgetting and collateral effects.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M65 145L103 86L163 109L183 185L113 191Z M103 86L185 66L238 78L303 66L367 95L415 134L373 184L302 194L240 208L183 185 M238 78L303 101L367 95 M303 101L324 155L373 184 M113 191L163 109 M324 155L415 134 M302 194L324 155 M163 109L185 66" fill="none" stroke="#d6d8d9" stroke-width="1.8"/>
+    <path d="M163 109L234 137L238 78 M183 185L234 137L303 101 M234 137L324 155 M234 137L240 208" fill="none" stroke="#969a9e" stroke-width="1.7" stroke-dasharray="4 5"/>
+    <circle cx="65" cy="145" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="103" cy="86" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="185" cy="66" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="113" cy="191" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="303" cy="66" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="367" cy="95" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="415" cy="134" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="373" cy="184" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="302" cy="194" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
+    <circle cx="163" cy="109" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+    <circle cx="183" cy="185" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+    <circle cx="238" cy="78" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+    <circle cx="303" cy="101" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+    <circle cx="324" cy="155" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+    <circle cx="240" cy="208" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+    <circle cx="234" cy="137" r="27" fill="white" stroke="#d3e5fd" stroke-width="2"/>
+    <circle cx="234" cy="137" r="17" fill="white" stroke="#0073ed" stroke-width="2.7" stroke-dasharray="5 5"/>
+    <path d="M227 137H241" fill="none" stroke="#0073ed" stroke-width="2.5"/>
+    <text x="237" y="247" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Target and neighboring knowledge</text>
+  </g>
+</svg>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 [RWKU: Benchmarking Real-World Knowledge Unlearning for Large Language Models](http://papers.nips.cc/paper_files/paper/2024/hash/b1f78dfc9ca0156498241012aec4efa0-Abstract-Datasets_and_Benchmarks_Track.html) \\
@@ -111,7 +271,30 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2024</div><img src='images/publication/ph3.png' alt="PH3" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">ACL 2024</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-ph3-title pub-ph3-desc">
+  <title id="pub-ph3-title">PH3 · Pruning a conflicting attention head</title>
+  <desc id="pub-ph3-desc">In the paper’s counterfactual capital example, memory favors Paris while the supplied context says Rome. Interrupting the memory-head pathway lets the context signal reach the answer.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <text x="82" y="76" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Memory</text>
+    <text x="81" y="180" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Context</text>
+    <path d="M39 97H139C170 97 178 112 208 112H219" fill="none" stroke="#191919" stroke-width="3"/>
+    <path d="M241 112C282 112 280 139 321 139H358" fill="none" stroke="#969a9e" stroke-width="2" stroke-dasharray="4 6"/>
+    <path d="M39 196H137C190 196 189 163 232 163C276 163 276 139 321 139H358" fill="none" stroke="#0073ed" stroke-width="3" pathLength="1" class="pub-trace"/>
+    <circle cx="39" cy="97" r="5" fill="#191919" stroke="#191919" stroke-width="2"/>
+    <circle cx="39" cy="196" r="5" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
+    <path d="M223 119L232 102 M231 119L240 102" fill="none" stroke="#191919" stroke-width="2.4"/>
+    <circle cx="304" cy="143" r="5.6" fill="white" stroke="#0073ed" stroke-width="2"/>
+    <path d="M349 133L359 139L349 145" fill="none" stroke="#0073ed" stroke-width="2.5"/>
+    <rect x="367" y="117" width="77" height="43" fill="#e6f2ff" stroke="#0073ed" stroke-width="1.8"/>
+    <text x="405" y="145" text-anchor="middle" fill="#0073ed" font-family="Arial, sans-serif" font-size="17">Rome</text>
+    <text x="231" y="84" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Pruned head</text>
+    <text x="84" y="122" text-anchor="middle" fill="#969a9e" font-family="Arial, sans-serif" font-size="17">Paris</text>
+    <text x="82" y="221" text-anchor="middle" fill="#0073ed" font-family="Arial, sans-serif" font-size="17">Rome</text>
+  </g>
+</svg>
+</div></div>
 <div class='paper-box-text' markdown="1">
 
 [Cutting Off the Head Ends the Conflict: A Mechanism for Interpreting and Mitigating Knowledge Conflicts in Language Models](https://aclanthology.org/2024.findings-acl.70) \\
