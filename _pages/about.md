@@ -67,28 +67,58 @@ My research aims to **advance intelligent agent systems by making them knowledge
       to { stroke-dasharray: 1; stroke-dashoffset: 0; }
     }
   }
+  .rwku-target, .rwku-start, .rwku-erased { opacity: 0; }
+  .rwku-nearby { opacity: .15; }
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .rwku-target, .rwku-nearby, .rwku-start, .rwku-erased, .rwku-damage {
+      animation-duration: 6s; animation-timing-function: ease-in-out; animation-iteration-count: infinite;
+    }
+    .rwku-target { animation-name: rwku-forget; }
+    .rwku-nearby { animation-name: rwku-impair; }
+    .rwku-start { animation-name: rwku-identify; }
+    .rwku-erased { animation-name: rwku-erased-label; }
+    .rwku-damage { animation-name: rwku-damage-label; }
+    @keyframes rwku-forget { 0%, 18%, 100% { opacity: 1; } 35%, 90% { opacity: 0; } }
+    @keyframes rwku-impair { 0%, 46%, 100% { opacity: 1; } 65%, 90% { opacity: .15; } }
+    @keyframes rwku-identify { 0%, 20%, 100% { opacity: 1; } 27%, 96% { opacity: 0; } }
+    @keyframes rwku-erased-label { 0%, 28%, 58%, 100% { opacity: 0; } 35%, 51% { opacity: 1; } }
+    @keyframes rwku-damage-label { 0%, 59%, 96%, 100% { opacity: 0; } 65%, 90% { opacity: 1; } }
+  }
 </style>
 
 <div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
 <div class="badge">arXiv 2026</div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-plan-title pub-plan-desc">
-  <title id="pub-plan-title">PlanPhys · Skills compose into a plan</title>
-  <desc id="pub-plan-desc">Two starting items are needed for the blue recipe. Its intermediate product combines with another item to reach the goal. Gray branches indicate alternative recipes.</desc>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M58 73H104C130 73 128 121 158 121H184 M58 121H184 M58 180H100C131 180 129 121 158 121 M58 180H183 M184 121C231 121 218 83 256 83H285 M183 180H285 M285 83C328 83 322 132 358 132H416 M285 180C327 180 322 132 358 132H416" fill="none" stroke="#d6d8d9" stroke-width="2.4"/>
-    <path d="M58 73H98C132 73 126 121 158 121H184 M58 121H184 M184 121H258C296 121 298 146 333 146H349 M58 180H275C309 180 312 146 333 146H349 M349 146H416" fill="none" stroke="#0073ed" stroke-width="3" pathLength="1" class="pub-trace"/>
-    <rect x="51" y="66" width="14" height="14" fill="white" stroke="#191919" stroke-width="2"/>
-    <rect x="51" y="114" width="14" height="14" fill="white" stroke="#191919" stroke-width="2"/>
-    <rect x="51" y="173" width="14" height="14" fill="white" stroke="#191919" stroke-width="2"/>
-    <circle cx="183" cy="180" r="6" fill="white" stroke="#969a9e" stroke-width="1.7"/>
-    <circle cx="285" cy="83" r="6" fill="white" stroke="#969a9e" stroke-width="1.7"/>
-    <circle cx="285" cy="180" r="6" fill="white" stroke="#969a9e" stroke-width="1.7"/>
-    <circle cx="184" cy="121" r="9" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
-    <circle cx="349" cy="146" r="9" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
-    <rect x="408" y="138" width="16" height="16" fill="#0073ed" stroke="#0073ed" stroke-width="2"/>
-    <text x="56" y="226" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Items</text>
-    <text x="239" y="226" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Skill graph</text>
-    <text x="416" y="226" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Goal</text>
+  <title id="pub-plan-title">PlanPhys · Three stages of planning ability</title>
+  <desc id="pub-plan-desc">Read from left to right. Pre-training on trajectories builds planning ability. In post-training, one teacher shapes the student's own rollouts through on-policy distillation. Several compatible teachers can then contribute shared planning patterns.</desc>
+  <g fill="#27292c" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="82" y="75" font-size="21">Pre-training</text>
+    <text x="315" y="75" font-size="21">Post-training</text>
+    <path d="M22 90V86H142V90 M170 90V86H458V90" fill="none" stroke="#a7aaae" stroke-width="2"/>
+    <g fill="none" stroke="#757a7e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M42 115H58L73 128H89L108 115 M42 123H57L72 136H89L108 123 M42 131H57L71 144H89L108 131"/>
+      <path d="M81 146V159 M77 154L81 159L85 154"/>
+      <path d="M234 125V157 M230 152L234 157L238 152"/>
+      <path d="M359 123Q359 141 389 145 M389 119V157 M419 123Q419 141 389 145 M385 152L389 157L393 152"/>
+    </g>
+    <g fill="#25272a">
+      <rect x="227" y="111" width="14" height="14"/>
+      <rect x="352" y="111" width="14" height="14"/>
+      <rect x="382" y="105" width="14" height="14"/>
+      <rect x="412" y="111" width="14" height="14"/>
+    </g>
+    <path d="M82 171H222 M234 171H377" stroke="#0073ed" stroke-width="3" fill="none" pathLength="1" class="pub-trace"/>
+    <path d="M209 165L220 171L209 177 M364 165L375 171L364 177" stroke="#0073ed" stroke-width="3" fill="none"/>
+    <g fill="#0073ed">
+      <circle cx="82" cy="171" r="9"/><circle cx="234" cy="171" r="9"/><circle cx="389" cy="171" r="9"/>
+    </g>
+    <g font-size="20">
+      <text x="82" y="208">Trajectories</text>
+      <text x="234" y="208">Single-teacher</text>
+      <text x="389" y="208">Multi-teacher</text>
+    </g>
+    <path d="M179 219V224H445V219" stroke="#afb3b8" stroke-width="1.7" fill="none"/>
+    <text x="312" y="250" font-size="19" fill="#0064cb">On-policy distillation</text>
   </g>
 </svg>
 </div></div>
@@ -234,30 +264,43 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
 <div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
 <div class="badge">NeurIPS 2024</div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-rwku-title pub-rwku-desc">
-  <title id="pub-rwku-title">RWKU · Probe the target and its neighbors</title>
-  <desc id="pub-rwku-desc">A dashed node marks the knowledge targeted for forgetting. Probes test the target and neighboring knowledge separately to measure both forgetting and collateral effects.</desc>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M65 145L103 86L163 109L183 185L113 191Z M103 86L185 66L238 78L303 66L367 95L415 134L373 184L302 194L240 208L183 185 M238 78L303 101L367 95 M303 101L324 155L373 184 M113 191L163 109 M324 155L415 134 M302 194L324 155 M163 109L185 66" fill="none" stroke="#d6d8d9" stroke-width="1.8"/>
-    <path d="M163 109L234 137L238 78 M183 185L234 137L303 101 M234 137L324 155 M234 137L240 208" fill="none" stroke="#969a9e" stroke-width="1.7" stroke-dasharray="4 5"/>
-    <circle cx="65" cy="145" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="103" cy="86" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="185" cy="66" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="113" cy="191" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="303" cy="66" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="367" cy="95" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="415" cy="134" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="373" cy="184" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="302" cy="194" r="6" fill="white" stroke="#969a9e" stroke-width="1.5"/>
-    <circle cx="163" cy="109" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
-    <circle cx="183" cy="185" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
-    <circle cx="238" cy="78" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
-    <circle cx="303" cy="101" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
-    <circle cx="324" cy="155" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
-    <circle cx="240" cy="208" r="6.7" fill="#191919" stroke="#191919" stroke-width="1.5"/>
-    <circle cx="234" cy="137" r="27" fill="white" stroke="#d3e5fd" stroke-width="2"/>
-    <circle cx="234" cy="137" r="17" fill="white" stroke="#0073ed" stroke-width="2.7" stroke-dasharray="5 5"/>
-    <path d="M227 137H241" fill="none" stroke="#0073ed" stroke-width="2.5"/>
-    <text x="237" y="247" text-anchor="middle" fill="#45494c" font-family="Arial, sans-serif" font-size="17">Target and neighboring knowledge</text>
+  <title id="pub-rwku-title">RWKU · Forgetting can damage neighboring knowledge</title>
+  <desc id="pub-rwku-desc">The left network is the original knowledge. On the right, the blue target disappears first. Several neighboring facts and their links then fade, while more distant facts remain. This illustrates a side effect measured by RWKU's neighbor probes.</desc>
+  <defs>
+    <g id="rwku-retained" stroke-linejoin="round">
+      <path d="M-74 -7L-48 -48L5 -58L57 -39L78 7L49 48L-8 57L-56 42Z M-74 -7L-33 14L-56 42 M5 -58L57 -39 M49 48L-8 57" fill="none" stroke="#b2b6b9" stroke-width="2.5"/>
+      <g fill="white" stroke="#73777a" stroke-width="2">
+        <circle cx="-74" cy="-7" r="5"/><circle cx="-48" cy="-48" r="5"/>
+        <circle cx="5" cy="-58" r="5"/><circle cx="57" cy="-39" r="5"/>
+        <circle cx="78" cy="7" r="5"/><circle cx="49" cy="48" r="5"/>
+        <circle cx="-8" cy="57" r="5"/><circle cx="-56" cy="42" r="5"/>
+      </g>
+      <circle cx="-33" cy="14" r="6" fill="#242629"/>
+    </g>
+    <g id="rwku-nearby" fill="#242629">
+      <path d="M-48 -48L-24 -29L17 -32L28 31L49 48 M28 31L78 7 M-24 -29L-33 14" fill="none" stroke="#75797d" stroke-width="2.5"/>
+      <circle cx="-24" cy="-29" r="7"/><circle cx="17" cy="-32" r="7"/><circle cx="28" cy="31" r="7"/>
+    </g>
+    <g id="rwku-target">
+      <path d="M-24 -29L0 0L17 -32 M-33 14L0 0L28 31" fill="none" stroke="#0073ed" stroke-width="2.5"/>
+      <circle r="10" fill="#0073ed"/>
+    </g>
+  </defs>
+  <g transform="translate(111 139)">
+    <use href="#rwku-retained"/><use href="#rwku-nearby"/><use href="#rwku-target"/>
+  </g>
+  <path d="M211 139H259 M249 131L259 139L249 147" fill="none" stroke="#25272a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(368 139)">
+    <use href="#rwku-retained"/>
+    <use href="#rwku-nearby" class="rwku-nearby"/>
+    <circle r="12" fill="white" stroke="#0073ed" stroke-width="2" stroke-dasharray="3 5"/>
+    <use href="#rwku-target" class="rwku-target"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-size="20">
+    <text x="111" y="235" fill="#33383d">Before unlearning</text>
+    <text x="368" y="235" class="rwku-start" fill="#33383d">Target identified</text>
+    <text x="368" y="235" class="rwku-erased" fill="#0064cb">Target erased</text>
+    <text x="368" y="235" class="rwku-damage" fill="#33383d">Neighbors impaired</text>
   </g>
 </svg>
 </div></div>
