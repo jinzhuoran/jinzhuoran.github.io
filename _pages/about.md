@@ -90,50 +90,76 @@ My research aims to **advance intelligent agent systems by making them knowledge
 <div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
 <div class="badge">ICLR 2027</div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-fate-title pub-fate-desc">
-  <title id="pub-fate-title">FATE · Different agents, one product</title>
-  <desc id="pub-fate-desc">Three agents with distinct roles exchange messages, drafts and charts, then deliver a single finished product together.</desc>
+  <title id="pub-fate-title">FATE · Eight agents, one product</title>
+  <desc id="pub-fate-desc">Eight agents with different roles exchange messages, pass drafts and charts between teammates, and deliver one finished product.</desc>
   <g fill="none" stroke="#25272a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
     <g stroke="#0073ed" stroke-width="3">
-      <path d="M100 76H180Q210 76 228 109 M111 90L100 76L114 68 M214 105L228 109L230 95"/>
-      <path d="M100 218H180Q210 218 228 185 M111 204L100 218L114 226 M214 189L228 185L230 199"/>
-      <path d="M63 114V179 M56 121L63 114L70 121 M56 172L63 179L70 172"/>
+      <path d="M78 78H135 M128 72L135 78L128 84 M201 78H258 M251 72L258 78L251 84"/>
+      <path d="M78 151H258 M85 145L78 151L85 157 M251 145L258 151L251 157"/>
+      <path d="M78 224H135 M85 218L78 224L85 230 M198 224H261 M254 218L261 224L254 230"/>
+      <path d="M45 123V105 M39 111L45 105L51 111 M45 179V197 M39 191L45 197L51 191"/>
+      <path d="M168 104V123 M162 117L168 123L174 117 M168 196V179 M162 185L168 179L174 185"/>
+      <path d="M291 104V121 M285 115L291 121L297 115 M291 197V183 M285 189L291 183L297 189"/>
     </g>
-    <g fill="white">
-      <path d="M140 53H165L177 65V99H140Z M165 53V65H177"/>
-      <path d="M149 76H168 M149 86H162" stroke-width="3"/>
-      <rect x="135" y="198" width="47" height="40" rx="4"/>
-      <path d="M146 228V220 M158 228V208 M170 228V214" stroke-width="6" stroke-linecap="butt" stroke="#0073ed"/>
-      <path d="M46 130H80Q88 130 88 138V152Q88 160 80 160H63L51 166V160H46Q38 160 38 152V138Q38 130 46 130Z"/>
-      <path d="M52 145H52.1 M63 145H63.1 M74 145H74.1" stroke-width="5" stroke="#0073ed"/>
+    <g fill="white" stroke-width="3">
+      <path d="M92 61H108L117 70V95H92Z M108 61V70H117 M99 78H110 M99 86H107"/>
+      <path d="M151 133H185Q194 133 194 142V157Q194 165 185 165H164L152 173V165H151Q142 165 142 157V142Q142 133 151 133Z"/>
+      <path d="M157 149H157.1 M168 149H168.1 M179 149H179.1" stroke="#0073ed" stroke-width="6"/>
+      <rect x="209" y="208" width="32" height="32" rx="4"/>
+      <path d="M217 233V226 M225 233V216 M233 233V221" stroke-width="5" stroke-linecap="butt" stroke="#0073ed"/>
     </g>
-    <g transform="translate(63 80) scale(.9)">
-      <path d="M-28 3V-5A28 25 0 0 1 28-5V3"/>
-      <rect x="-22" y="-17" width="44" height="37" rx="15"/>
-      <path d="M-8-3V3 M8-3V3" stroke-width="5"/>
-      <path d="M28 7Q28 24 9 24H4"/>
-      <path d="M-28-4V7 M28-4V7 M2 24H7" stroke="#0073ed" stroke-width="8"/>
+    <g transform="translate(45 78)">
+      <path d="M-24 0V-3A24 21 0 0 1 24-3V4Q24 19 8 19H4"/>
+      <rect x="-18" y="-13" width="36" height="28" rx="11"/>
+      <path d="M-7-2V3 M7-2V3" stroke-width="5"/>
+      <path d="M-24-4V5 M24-4V5 M2 19H5" stroke="#0073ed" stroke-width="7"/>
     </g>
-    <g transform="translate(63 223)">
-      <path d="M0-17V-27 M-30 0H-26 M26 0H30"/>
-      <circle cy="-30" r="4" fill="#0073ed" stroke="#0073ed"/>
-      <rect x="-26" y="-17" width="52" height="40" rx="6"/>
-      <circle cx="-11" r="7" stroke="#0073ed"/><circle cx="11" r="7" stroke="#0073ed"/>
-      <path d="M-4 0H4 M-5 14H5"/>
+    <g transform="translate(168 78)">
+      <rect x="-19" y="-10" width="38" height="28" rx="9"/>
+      <path d="M-7 3V7 M7 3V7" stroke-width="5"/>
+      <path d="M-21-5Q-19-22 0-22Q19-22 21-5Z" fill="#e2f1ff"/>
+      <path d="M0-23V-13 M-25-5H25" stroke="#0073ed" stroke-width="5"/>
     </g>
-    <g transform="translate(248 147)">
-      <path d="M-28-5Q-28-32 0-32Q28-32 28-5Q28 11 0 11Q-28 11-28-5Z"/>
-      <rect x="-19" y="-18" width="38" height="19" rx="9" fill="#25272a"/>
-      <path d="M-8-11V-6 M8-11V-6" stroke="white" stroke-width="4"/>
-      <path d="M-27 33Q-26 17-10 17L0 26L10 17Q26 17 27 33"/>
-      <path d="M0 24V33" stroke="#0073ed" stroke-width="7"/>
+    <g transform="translate(291 78)">
+      <path d="M-22-20L-8-12H8L22-20V2Q22 18 0 18Q-22 18-22 2Z"/>
+      <path d="M-13 1L-7 4 M13 1L7 4" stroke-width="5"/>
+      <path d="M-3 10H3" stroke="#0073ed"/>
     </g>
-    <path d="M293 147H341 M330 138L341 147L330 156" stroke="#0073ed" stroke-width="5" pathLength="1" class="pub-trace"/>
-    <path d="M360 121L405 100L450 121V173L405 195L360 173Z M360 121L405 143L450 121 M405 143V195"/>
-    <path d="M382 111L427 132V146" stroke="#0073ed" stroke-width="5"/>
-    <circle cx="442" cy="178" r="19" fill="#0073ed" stroke="white" stroke-width="4"/>
-    <path d="M434 178L440 184L451 172" stroke="white"/>
+    <g transform="translate(45 151)">
+      <rect x="-23" y="-17" width="46" height="35" rx="6"/>
+      <circle cx="-10" cy="-2" r="7" stroke="#0073ed"/><circle cx="10" cy="-2" r="7" stroke="#0073ed"/>
+      <path d="M-3-2H3 M-4 10H4"/>
+    </g>
+    <g transform="translate(291 151)">
+      <path d="M-23-5Q-23-23 0-23Q23-23 23-5Q23 10 0 10Q-23 10-23-5Z"/>
+      <rect x="-16" y="-14" width="32" height="16" rx="8" fill="#25272a"/>
+      <path d="M-7-8V-4 M7-8V-4" stroke="white" stroke-width="4"/>
+      <path d="M-22 25Q-21 14-9 14L0 21L9 14Q21 14 22 25"/>
+      <path d="M0 20V26" stroke="#0073ed" stroke-width="6"/>
+    </g>
+    <g transform="translate(45 224)">
+      <circle r="20"/><path d="M-25-4V4 M25-4V4" stroke-width="5"/>
+      <circle r="11" fill="#0073ed" stroke="none"/><circle cx="3" cy="-3" r="3" fill="white" stroke="none"/>
+    </g>
+    <g transform="translate(168 224)">
+      <path d="M-12-10L-18-21 M12-10L18-21"/>
+      <path d="M-18-21H-18.1 M18-21H18.1" stroke="#0073ed" stroke-width="8"/>
+      <rect x="-23" y="-11" width="46" height="31" rx="11"/>
+      <path d="M-11 1V4 M11 1V4" stroke-width="5"/>
+      <path d="M-5 10Q0 15 5 10"/>
+    </g>
+    <g transform="translate(291 224)">
+      <path d="M-21 5L-15-14H15L21 5L14 19H-14Z"/>
+      <path d="M-14-14H14 M-9 11H9" stroke="#0073ed" stroke-width="5"/>
+      <path d="M-10-2H-5 M5-2H10" stroke-width="5"/>
+    </g>
+    <path d="M326 151H353 M345 143L353 151L345 159" stroke="#0073ed" stroke-width="5" pathLength="1" class="pub-trace"/>
+    <path d="M366 125L411 104L456 125V177L411 199L366 177Z M366 125L411 147L456 125 M411 147V199"/>
+    <path d="M388 115L433 136V150" stroke="#0073ed" stroke-width="5"/>
+    <circle cx="448" cy="182" r="19" fill="#0073ed" stroke="white" stroke-width="4"/>
+    <path d="M440 182L446 188L457 176" stroke="white"/>
   </g>
-  <text x="405" y="230" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#25272a">Product</text>
+  <text x="411" y="233" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#25272a">Product</text>
 </svg>
 </div></div>
 <div class='paper-box-text' markdown="1">
