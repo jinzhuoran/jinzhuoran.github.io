@@ -90,29 +90,50 @@ My research aims to **advance intelligent agent systems by making them knowledge
 <div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
 <div class="badge">ICLR 2027</div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-fate-title pub-fate-desc">
-  <title id="pub-fate-title">FATE · From individual roles to a shared deliverable</title>
-  <desc id="pub-fate-desc">Three agents have different resources and permissions. They exchange intermediate work and combine it into one report. FATE evaluates both individual contributions and the team result.</desc>
-  <g fill="none" stroke="#25272a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M56 53H77L88 64V87H56Z M77 53V64H88 M64 70H79 M64 78H75"/>
-    <rect x="52" y="113" width="40" height="32" rx="3"/>
-    <path d="M52 124H92 M65 124V145 M52 134H92"/>
-    <circle cx="62" cy="184" r="10"/><path d="M69 191L85 207L92 200 M79 201L85 195"/>
-    <path d="M106 70H176 M106 129H176 M106 188H176 M169 64L176 70L169 76 M169 123L176 129L169 135 M169 182L176 188L169 194" stroke="#8c9196" stroke-width="2.5"/>
-    <path d="M211 87V112 M222 112V87 M211 146V171 M222 171V146" stroke="#0073ed"/>
-    <g fill="white">
-      <rect x="190" y="53" width="53" height="34" rx="11"/>
-      <rect x="190" y="112" width="53" height="34" rx="11"/>
-      <rect x="190" y="171" width="53" height="34" rx="11"/>
+  <title id="pub-fate-title">FATE · Different agents, one product</title>
+  <desc id="pub-fate-desc">Three agents with distinct roles exchange messages, drafts and charts, then deliver a single finished product together.</desc>
+  <g fill="none" stroke="#25272a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#0073ed" stroke-width="3">
+      <path d="M100 76H180Q210 76 228 109 M111 90L100 76L114 68 M214 105L228 109L230 95"/>
+      <path d="M100 218H180Q210 218 228 185 M111 204L100 218L114 226 M214 189L228 185L230 199"/>
+      <path d="M63 114V179 M56 121L63 114L70 121 M56 172L63 179L70 172"/>
     </g>
-    <path d="M208 67V73 M225 67V73 M208 126V132 M225 126V132 M208 185V191 M225 185V191" stroke-width="5"/>
-    <path d="M244 70H263C301 70 272 129 311 129H342 M244 188H263C301 188 272 129 311 129 M244 129H311" stroke="#0073ed" stroke-width="3.5" pathLength="1" class="pub-trace"/>
-    <path d="M332 121L342 129L332 137" stroke="#0073ed"/>
-    <path d="M357 77H413L437 101V181H357Z M413 77V101H437 M372 99H396 M372 111H410 M372 163H422"/>
-    <path d="M380 149V140 M397 149V125 M414 149V132" stroke="#0073ed" stroke-width="8" stroke-linecap="butt"/>
+    <g fill="white">
+      <path d="M140 53H165L177 65V99H140Z M165 53V65H177"/>
+      <path d="M149 76H168 M149 86H162" stroke-width="3"/>
+      <rect x="135" y="198" width="47" height="40" rx="4"/>
+      <path d="M146 228V220 M158 228V208 M170 228V214" stroke-width="6" stroke-linecap="butt" stroke="#0073ed"/>
+      <path d="M46 130H80Q88 130 88 138V152Q88 160 80 160H63L51 166V160H46Q38 160 38 152V138Q38 130 46 130Z"/>
+      <path d="M52 145H52.1 M63 145H63.1 M74 145H74.1" stroke-width="5" stroke="#0073ed"/>
+    </g>
+    <g transform="translate(63 80) scale(.9)">
+      <path d="M-28 3V-5A28 25 0 0 1 28-5V3"/>
+      <rect x="-22" y="-17" width="44" height="37" rx="15"/>
+      <path d="M-8-3V3 M8-3V3" stroke-width="5"/>
+      <path d="M28 7Q28 24 9 24H4"/>
+      <path d="M-28-4V7 M28-4V7 M2 24H7" stroke="#0073ed" stroke-width="8"/>
+    </g>
+    <g transform="translate(63 223)">
+      <path d="M0-17V-27 M-30 0H-26 M26 0H30"/>
+      <circle cy="-30" r="4" fill="#0073ed" stroke="#0073ed"/>
+      <rect x="-26" y="-17" width="52" height="40" rx="6"/>
+      <circle cx="-11" r="7" stroke="#0073ed"/><circle cx="11" r="7" stroke="#0073ed"/>
+      <path d="M-4 0H4 M-5 14H5"/>
+    </g>
+    <g transform="translate(248 147)">
+      <path d="M-28-5Q-28-32 0-32Q28-32 28-5Q28 11 0 11Q-28 11-28-5Z"/>
+      <rect x="-19" y="-18" width="38" height="19" rx="9" fill="#25272a"/>
+      <path d="M-8-11V-6 M8-11V-6" stroke="white" stroke-width="4"/>
+      <path d="M-27 33Q-26 17-10 17L0 26L10 17Q26 17 27 33"/>
+      <path d="M0 24V33" stroke="#0073ed" stroke-width="7"/>
+    </g>
+    <path d="M293 147H341 M330 138L341 147L330 156" stroke="#0073ed" stroke-width="5" pathLength="1" class="pub-trace"/>
+    <path d="M360 121L405 100L450 121V173L405 195L360 173Z M360 121L405 143L450 121 M405 143V195"/>
+    <path d="M382 111L427 132V146" stroke="#0073ed" stroke-width="5"/>
+    <circle cx="442" cy="178" r="19" fill="#0073ed" stroke="white" stroke-width="4"/>
+    <path d="M434 178L440 184L451 172" stroke="white"/>
   </g>
-  <g font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#25272a">
-    <text x="72" y="242">Resources</text><text x="216" y="242">Team</text><text x="397" y="242">Deliverable</text>
-  </g>
+  <text x="405" y="230" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#25272a">Product</text>
 </svg>
 </div></div>
 <div class='paper-box-text' markdown="1">
@@ -162,30 +183,35 @@ Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Daojian Zeng, 
 <div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
 <div class="badge">ICLR 2027</div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-mtrl-title pub-mtrl-desc">
-  <title id="pub-mtrl-title">Multi-turn RL · Success depends on the turn budget</title>
-  <desc id="pub-mtrl-desc">Table 1, DeepCoder-MT, Qwen3-4B. At 25%, 50%, 75% and 100% of the turn budget, Pass@8 is 34.0%, 43.5%, 47.3% and 48.3% for the base model, versus 29.2%, 48.0%, 56.0% and 59.0% for GRPO Full.</desc>
-  <g font-family="Arial, sans-serif" font-size="20" fill="#25272a">
-    <text x="451" y="37" text-anchor="end">DeepCoder-MT</text>
-    <text x="26" y="69">Pass@8</text>
+  <title id="pub-mtrl-title">Pass@(K, T)</title>
+  <desc id="pub-mtrl-desc">Example from Table 1 with K fixed at 8. The red and green bands indicate lower and higher turn budgets T. At 25%, 50%, 75% and 100% of the budget, the base model scores 34.0%, 43.5%, 47.3% and 48.3%, versus 29.2%, 48.0%, 56.0% and 59.0% after RL.</desc>
+  <g font-family="Arial, sans-serif" font-size="21" fill="#25272a">
+    <text x="285" y="38" font-size="24" text-anchor="middle">Pass@(K, T)</text>
+    <rect x="75" y="52" width="157" height="160" fill="#ef4444" fill-opacity=".13"/>
+    <rect x="232" y="52" width="157" height="160" fill="#22b66a" fill-opacity=".15"/>
+    <g text-anchor="middle" font-size="20">
+      <text x="153" y="77" fill="#a93232">Low T</text>
+      <text x="311" y="77" fill="#17633d">High T</text>
+    </g>
     <g text-anchor="end" fill="#60656a" font-size="18">
-      <text x="69" y="98">60%</text><text x="69" y="158">40%</text><text x="69" y="218">20%</text>
+      <text x="65" y="98">60%</text><text x="65" y="158">40%</text><text x="65" y="218">20%</text>
     </g>
     <g stroke-linejoin="round" fill="none">
-      <path d="M80 92H352 M80 152H352 M80 212H352" stroke="#d5d8dc" stroke-width="2"/>
-      <path d="M95 170L175 141.5L255 130.1L335 127.1" stroke="#25272a" stroke-width="3.5"/>
+      <path d="M75 92H389 M75 152H389 M75 212H389" stroke="#25272a" stroke-opacity=".15" stroke-width="2"/>
+      <path d="M100 170L188 141.5L276 130.1L364 127.1" stroke="#25272a" stroke-width="3.5"/>
       <g stroke="#25272a" fill="white" stroke-width="3">
-        <circle cx="95" cy="170" r="6"/><circle cx="175" cy="141.5" r="6"/><circle cx="255" cy="130.1" r="6"/><circle cx="335" cy="127.1" r="6"/>
+        <circle cx="100" cy="170" r="6"/><circle cx="188" cy="141.5" r="6"/><circle cx="276" cy="130.1" r="6"/><circle cx="364" cy="127.1" r="6"/>
       </g>
-      <path d="M95 184.4L175 128L255 104L335 95" stroke="#0073ed" stroke-width="4" pathLength="1" class="pub-trace"/>
+      <path d="M100 184.4L188 128L276 104L364 95" stroke="#0073ed" stroke-width="4" pathLength="1" class="pub-trace"/>
       <g fill="#0073ed">
-        <circle cx="95" cy="184.4" r="6"/><circle cx="175" cy="128" r="6"/><circle cx="255" cy="104" r="6"/><circle cx="335" cy="95" r="6"/>
+        <circle cx="100" cy="184.4" r="6"/><circle cx="188" cy="128" r="6"/><circle cx="276" cy="104" r="6"/><circle cx="364" cy="95" r="6"/>
       </g>
     </g>
-    <text x="354" y="100" fill="#0073ed">GRPO Full</text><text x="354" y="134">Base</text>
+    <text x="398" y="102" fill="#0073ed">RL</text><text x="398" y="134">Base</text>
     <g text-anchor="middle" font-size="18">
-      <text x="95" y="236">25%</text><text x="175" y="236">50%</text><text x="255" y="236">75%</text><text x="335" y="236">100%</text>
+      <text x="100" y="234">25%</text><text x="188" y="234">50%</text><text x="276" y="234">75%</text><text x="364" y="234">100%</text>
     </g>
-    <text x="215" y="260" text-anchor="middle">Turn budget</text>
+    <text x="232" y="259" text-anchor="middle">Turn budget (T)</text>
   </g>
 </svg>
 </div></div>
