@@ -256,7 +256,7 @@ Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Daojian Zeng, 
 <div class='paper-box-text' markdown="1">
 
 [What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?](https://openreview.net/forum?id=AU1JMnA2cK) \\
-Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Yuanming Zhang, Kang Liu, Jun Zhao
+Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Kang Liu, Jun Zhao
 
 [![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=AU1JMnA2cK)
 
@@ -548,7 +548,7 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
   Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
 
 * [What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?](https://openreview.net/forum?id=AU1JMnA2cK). **ICLR 2027**.<br>
-  Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Yuanming Zhang, Kang Liu, Jun Zhao
+  Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Kang Liu, Jun Zhao
 
 * [GOOSE: Which Video Does Not Belong? Multi-Video Reasoning for Out-of-Context Detection in Event Streams](https://openreview.net/forum?id=OQAHOUe5wE). **ICLR 2027**.<br>
   Shaoping Huang, Shuwen Xu, Haolin Ren, Zhaoxuan Wang, Jiahao Su, Kejian Zhu, Jiachun Li, Yumin.Zhong, Chenhao Yuan, **Zhuoran Jin**, Shizhu He, Kang Liu, Jun Zhao
