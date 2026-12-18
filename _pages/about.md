@@ -213,7 +213,7 @@ Tianyi Men, Dongqi Huang, Jinshan Gao, **Zhuoran Jin**, Lingshuai Wang, Zhitao H
 [AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding](https://openreview.net/forum?id=KtoceE7tyD) \\
 Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
 
-[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=KtoceE7tyD) [![arXiv](https://img.shields.io/badge/arXiv-2610.38678-b31b1b.svg?logo=arxiv)](https://arxiv.org/pdf/2610.38678) [![Code](https://img.shields.io/badge/GitHub-Code-black.svg?logo=github)](https://github.com/wanglu-cs/AskStream) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-blue.svg)](https://huggingface.co/datasets/wanglucs/AskStream)
+[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=KtoceE7tyD) [![Code](https://img.shields.io/badge/GitHub-Code-black.svg?logo=github)](https://github.com/wanglu-cs/AskStream) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-blue.svg)](https://huggingface.co/datasets/wanglucs/AskStream)
 
 </div>
 </div>
@@ -258,7 +258,7 @@ Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Daojian Zeng, 
 [What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?](https://openreview.net/forum?id=AU1JMnA2cK) \\
 Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Yuanming Zhang, Kang Liu, Jun Zhao
 
-[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=AU1JMnA2cK) [![arXiv](https://img.shields.io/badge/arXiv-2611.06483-b31b1b.svg?logo=arxiv)](https://arxiv.org/pdf/2611.06483)
+[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=AU1JMnA2cK)
 
 </div>
 </div>
@@ -525,6 +525,20 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
 </div>
 </div>
 
+## Preprint
+
+* [Environments as Scaffold: Enriching Feedback to Bootstrap Self-Evolving Agents in Long-Horizon Tasks](https://arxiv.org/pdf/2609.08404). **arXiv 2026**.<br>
+  Hongbang Yuan, **Zhuoran Jin**, Yixin Cao
+
+* [SFT Conflicts, RL Coexists: A Theoretical and Empirical Analysis of Multi-Task Learning for LLMs](https://arxiv.org/pdf/2608.03573). **arXiv 2026**.<br>
+  Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Hongbang Yuan, Yushi Bai, Kang Liu, Juanzi Li, Jun Zhao
+
+* [Beyond Simply Environment Scaling: Designing Effective Environment Distributions for Multimodal Agent Learning](https://arxiv.org/pdf/2608.03571). **arXiv 2026**.<br>
+  Kejian Zhu, **Zhuoran Jin**, Dongqi Huang, Hongbang Yuan, Yupu Hao, Kang Liu, Jun Zhao
+
+* [The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/pdf/2607.24720). **arXiv 2026**.<br>
+  Tianyi Men, **Zhuoran Jin**, Kang Liu, Jun Zhao
+
 ## 2027
 
 * [FATE: First Agent Teams Exam](https://openreview.net/forum?id=nsCC8uFBkj). **ICLR 2027**.<br>
@@ -540,18 +554,6 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
   Shaoping Huang, Shuwen Xu, Haolin Ren, Zhaoxuan Wang, Jiahao Su, Kejian Zhu, Jiachun Li, Yumin.Zhong, Chenhao Yuan, **Zhuoran Jin**, Shizhu He, Kang Liu, Jun Zhao
 
 ## 2026
-
-* [Environments as Scaffold: Enriching Feedback to Bootstrap Self-Evolving Agents in Long-Horizon Tasks](https://arxiv.org/pdf/2609.08404). **arXiv 2026**.<br>
-  Hongbang Yuan, **Zhuoran Jin**, Yixin Cao
-
-* [SFT Conflicts, RL Coexists: A Theoretical and Empirical Analysis of Multi-Task Learning for LLMs](https://arxiv.org/pdf/2608.03573). **arXiv 2026**.<br>
-  Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Hongbang Yuan, Yushi Bai, Kang Liu, Juanzi Li, Jun Zhao
-
-* [Beyond Simply Environment Scaling: Designing Effective Environment Distributions for Multimodal Agent Learning](https://arxiv.org/pdf/2608.03571). **arXiv 2026**.<br>
-  Kejian Zhu, **Zhuoran Jin**, Dongqi Huang, Hongbang Yuan, Yupu Hao, Kang Liu, Jun Zhao
-
-* [The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/pdf/2607.24720). **arXiv 2026**.<br>
-  Tianyi Men, **Zhuoran Jin**, Kang Liu, Jun Zhao
 
 * [SwarmBench: Can Large Language Models Act as Agent Swarm Orchestrators?](https://arxiv.org/pdf/2608.30661). **EMNLP Findings 2026**.<br>
   Jinshan Gao, **Zhuoran Jin**, Tianyi Men, Kang Liu, Jun Zhao
