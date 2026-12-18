@@ -88,6 +88,118 @@ My research aims to **advance intelligent agent systems by making them knowledge
 </style>
 
 <div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">ICLR 2027</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-fate-title pub-fate-desc">
+  <title id="pub-fate-title">FATE · From individual roles to a shared deliverable</title>
+  <desc id="pub-fate-desc">Three agents have different resources and permissions. They exchange intermediate work and combine it into one report. FATE evaluates both individual contributions and the team result.</desc>
+  <g fill="none" stroke="#25272a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 53H77L88 64V87H56Z M77 53V64H88 M64 70H79 M64 78H75"/>
+    <rect x="52" y="113" width="40" height="32" rx="3"/>
+    <path d="M52 124H92 M65 124V145 M52 134H92"/>
+    <circle cx="62" cy="184" r="10"/><path d="M69 191L85 207L92 200 M79 201L85 195"/>
+    <path d="M106 70H176 M106 129H176 M106 188H176 M169 64L176 70L169 76 M169 123L176 129L169 135 M169 182L176 188L169 194" stroke="#8c9196" stroke-width="2.5"/>
+    <path d="M211 87V112 M222 112V87 M211 146V171 M222 171V146" stroke="#0073ed"/>
+    <g fill="white">
+      <rect x="190" y="53" width="53" height="34" rx="11"/>
+      <rect x="190" y="112" width="53" height="34" rx="11"/>
+      <rect x="190" y="171" width="53" height="34" rx="11"/>
+    </g>
+    <path d="M208 67V73 M225 67V73 M208 126V132 M225 126V132 M208 185V191 M225 185V191" stroke-width="5"/>
+    <path d="M244 70H263C301 70 272 129 311 129H342 M244 188H263C301 188 272 129 311 129 M244 129H311" stroke="#0073ed" stroke-width="3.5" pathLength="1" class="pub-trace"/>
+    <path d="M332 121L342 129L332 137" stroke="#0073ed"/>
+    <path d="M357 77H413L437 101V181H357Z M413 77V101H437 M372 99H396 M372 111H410 M372 163H422"/>
+    <path d="M380 149V140 M397 149V125 M414 149V132" stroke="#0073ed" stroke-width="8" stroke-linecap="butt"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="21" text-anchor="middle" fill="#25272a">
+    <text x="72" y="242">Resources</text><text x="216" y="242">Team</text><text x="397" y="242">Deliverable</text>
+  </g>
+</svg>
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+[FATE: First Agent Teams Exam](https://openreview.net/forum?id=nsCC8uFBkj) \\
+Tianyi Men, Dongqi Huang, Jinshan Gao, **Zhuoran Jin**, Lingshuai Wang, Zhitao He, Kejian Zhu, Shaoping Huang, Lu Wang, Longxiang Wang, Yufei Li, Shengjia Hua, Hongbang Yuan, Bingning Wang, Yupu Hao, Yan Zheng, Chenlong Zhang, Kang Liu, Jun Zhao
+
+[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=nsCC8uFBkj)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">ICLR 2027</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-ask-title pub-ask-desc">
+  <title id="pub-ask-title">AskStream · When to ask in a video stream</title>
+  <desc id="pub-ask-desc">Illustrative navigation example. The assistant waits until a fork appears, asks which destination the user wants, then uses the reply to recommend the right branch.</desc>
+  <g stroke="#25272a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="23" y="77" width="130" height="89" rx="8"/>
+    <rect x="175" y="77" width="130" height="89" rx="8"/>
+    <rect x="327" y="77" width="130" height="89" rx="8"/>
+    <path d="M24 125L52 101L76 121 M92 120L114 95L152 125 M176 125L204 101L228 121 M244 120L266 95L304 125 M328 125L356 101L380 121 M396 120L418 95L456 125" stroke="#a4a9ae" stroke-width="2.5"/>
+    <path d="M24 125H83L52 165 M152 125H93L124 165 M88 131V136 M88 146V157"/>
+    <path d="M176 125H185L219 148L207 165 M304 125H295L261 148L273 165 M201 125L240 139L279 125"/>
+    <path d="M328 125H337L371 148L359 165 M456 125H447L413 148L425 165 M353 125L392 139L431 125"/>
+    <path d="M225 46H255Q267 46 267 58V78Q267 90 255 90H249L235 103V90H225Q213 90 213 78V58Q213 46 225 46Z" stroke="#0073ed" fill="white"/>
+    <path d="M232 62C232 50 251 52 248 63C247 68 240 67 240 73 M240 80H240.1" stroke="#0073ed" stroke-width="4"/>
+    <path d="M392 156V141Q392 135 399 130L425 110 M410 110H425V125" stroke="#0073ed" stroke-width="5" pathLength="1" class="pub-trace"/>
+    <path d="M30 193H450 M441 186L450 193L441 200" stroke="#94999d" stroke-width="2.5"/>
+    <circle cx="88" cy="193" r="7" fill="white"/><circle cx="240" cy="193" r="8" fill="#0073ed" stroke="#0073ed"/><circle cx="392" cy="193" r="7" fill="white"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#25272a">
+    <text x="88" y="235">Wait</text><text x="240" y="235" fill="#0073ed">Ask</text><text x="392" y="235">Answer</text>
+  </g>
+</svg>
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+[AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding](https://openreview.net/forum?id=KtoceE7tyD) \\
+Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
+
+[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=KtoceE7tyD) [![arXiv](https://img.shields.io/badge/arXiv-2610.38678-b31b1b.svg?logo=arxiv)](https://arxiv.org/pdf/2610.38678) [![Code](https://img.shields.io/badge/GitHub-Code-black.svg?logo=github)](https://github.com/wanglu-cs/AskStream) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-blue.svg)](https://huggingface.co/datasets/wanglucs/AskStream)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
+<div class="badge">ICLR 2027</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-mtrl-title pub-mtrl-desc">
+  <title id="pub-mtrl-title">Multi-turn RL · Success depends on the turn budget</title>
+  <desc id="pub-mtrl-desc">Table 1, DeepCoder-MT, Qwen3-4B. At 25%, 50%, 75% and 100% of the turn budget, Pass@8 is 34.0%, 43.5%, 47.3% and 48.3% for the base model, versus 29.2%, 48.0%, 56.0% and 59.0% for GRPO Full.</desc>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#25272a">
+    <text x="451" y="37" text-anchor="end">DeepCoder-MT</text>
+    <text x="26" y="69">Pass@8</text>
+    <g text-anchor="end" fill="#60656a" font-size="18">
+      <text x="69" y="98">60%</text><text x="69" y="158">40%</text><text x="69" y="218">20%</text>
+    </g>
+    <g stroke-linejoin="round" fill="none">
+      <path d="M80 92H352 M80 152H352 M80 212H352" stroke="#d5d8dc" stroke-width="2"/>
+      <path d="M95 170L175 141.5L255 130.1L335 127.1" stroke="#25272a" stroke-width="3.5"/>
+      <g stroke="#25272a" fill="white" stroke-width="3">
+        <circle cx="95" cy="170" r="6"/><circle cx="175" cy="141.5" r="6"/><circle cx="255" cy="130.1" r="6"/><circle cx="335" cy="127.1" r="6"/>
+      </g>
+      <path d="M95 184.4L175 128L255 104L335 95" stroke="#0073ed" stroke-width="4" pathLength="1" class="pub-trace"/>
+      <g fill="#0073ed">
+        <circle cx="95" cy="184.4" r="6"/><circle cx="175" cy="128" r="6"/><circle cx="255" cy="104" r="6"/><circle cx="335" cy="95" r="6"/>
+      </g>
+    </g>
+    <text x="354" y="100" fill="#0073ed">GRPO Full</text><text x="354" y="134">Base</text>
+    <g text-anchor="middle" font-size="18">
+      <text x="95" y="236">25%</text><text x="175" y="236">50%</text><text x="255" y="236">75%</text><text x="335" y="236">100%</text>
+    </g>
+    <text x="215" y="260" text-anchor="middle">Turn budget</text>
+  </g>
+</svg>
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+[What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?](https://openreview.net/forum?id=AU1JMnA2cK) \\
+Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Yuanming Zhang, Kang Liu, Jun Zhao
+
+[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=openreview)](https://openreview.net/forum?id=AU1JMnA2cK) [![arXiv](https://img.shields.io/badge/arXiv-2611.06483-b31b1b.svg?logo=arxiv)](https://arxiv.org/pdf/2611.06483)
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
 <div class="badge">arXiv 2026</div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-plan-title pub-plan-desc">
   <title id="pub-plan-title">PlanPhys · Three stages of planning ability</title>
