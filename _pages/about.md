@@ -42,6 +42,7 @@ My research aims to **advance intelligent agent systems by making them knowledge
 
 # 🔥 News
 
+* *2026-12*:  🎉 Four papers have been accepted to ICLR 2027.
 * *2026-11*:  🏆 My doctoral dissertation was recognized under the Doctoral Dissertation Incentive Program of the Chinese Information Processing Society of China.
 * *2026-08*:  🎉 Three papers are accepted by EMNLP 2026.
 * *2026-06*:  🎉 One paper is accepted by ECCV 2026.
@@ -348,13 +349,21 @@ Kejian Zhu, **Zhuoran Jin**, Hongbang Yuan, Jiachun Li, Shangqing Tu, Pengfei Ca
 </div>
 </div>
 
+## 2027
+
+* [FATE: First Agent Teams Exam](https://openreview.net/forum?id=nsCC8uFBkj). **ICLR 2027**.<br>
+  Tianyi Men, Dongqi Huang, Jinshan Gao, **Zhuoran Jin**, Lingshuai Wang, Zhitao He, Kejian Zhu, Shaoping Huang, Lu Wang, Longxiang Wang, Yufei Li, Shengjia Hua, Hongbang Yuan, Bingning Wang, Yupu Hao, Yan Zheng, Chenlong Zhang, Kang Liu, Jun Zhao
+
+* [AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding](https://openreview.net/forum?id=KtoceE7tyD). **ICLR 2027**.<br>
+  Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
+
+* [What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?](https://openreview.net/forum?id=AU1JMnA2cK). **ICLR 2027**.<br>
+  Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Yuanming Zhang, Kang Liu, Jun Zhao
+
+* [GOOSE: Which Video Does Not Belong? Multi-Video Reasoning for Out-of-Context Detection in Event Streams](https://openreview.net/forum?id=OQAHOUe5wE). **ICLR 2027**.<br>
+  Shaoping Huang, Shuwen Xu, Haolin Ren, Zhaoxuan Wang, Jiahao Su, Kejian Zhu, Jiachun Li, Yumin.Zhong, Chenhao Yuan, **Zhuoran Jin**, Shizhu He, Kang Liu, Jun Zhao
+
 ## 2026
-
-* [What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?](https://arxiv.org/pdf/2611.06483). **arXiv 2026**.<br>
-  Kejian Zhu, **Zhuoran Jin**, Shangqing Tu, Tianyi Men, Yupu Hao, Jiachun Li, Kang Liu, Jun Zhao
-
-* [AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding](https://arxiv.org/pdf/2610.38678). **arXiv 2026**.<br>
-  Lu Wang, **Zhuoran Jin**, Longxiang Wang, Junhong Chen, Yupu Hao, Yao Xu, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
 
 * [Environments as Scaffold: Enriching Feedback to Bootstrap Self-Evolving Agents in Long-Horizon Tasks](https://arxiv.org/pdf/2609.08404). **arXiv 2026**.<br>
   Hongbang Yuan, **Zhuoran Jin**, Yixin Cao
