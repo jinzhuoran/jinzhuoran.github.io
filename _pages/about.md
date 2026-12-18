@@ -90,16 +90,14 @@ My research aims to **advance intelligent agent systems by making them knowledge
 <div class='paper-box'><div class='paper-box-image'><div class="pub-figure" markdown="0">
 <div class="badge">ICLR 2027</div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="pub-art" role="img" aria-labelledby="pub-fate-title pub-fate-desc">
-  <title id="pub-fate-title">FATE · Eight agents, one product</title>
-  <desc id="pub-fate-desc">Eight agents with different roles exchange messages, pass drafts and charts between teammates, and deliver one finished product.</desc>
+  <title id="pub-fate-title">FATE · Eight professions, one product</title>
+  <desc id="pub-fate-desc">A doctor, teacher, engineer, photographer, manager, chef, programmer and scientist illustrate how agents in different professions share messages, drafts and charts to deliver a single product.</desc>
   <g fill="none" stroke="#25272a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
     <g stroke="#0073ed" stroke-width="3">
       <path d="M78 78H135 M128 72L135 78L128 84 M201 78H258 M251 72L258 78L251 84"/>
       <path d="M78 151H258 M85 145L78 151L85 157 M251 145L258 151L251 157"/>
       <path d="M78 224H135 M85 218L78 224L85 230 M198 224H261 M254 218L261 224L254 230"/>
-      <path d="M45 123V105 M39 111L45 105L51 111 M45 179V197 M39 191L45 197L51 191"/>
-      <path d="M168 104V123 M162 117L168 123L174 117 M168 196V179 M162 185L168 179L174 185"/>
-      <path d="M291 104V121 M285 115L291 121L297 115 M291 197V183 M285 189L291 183L297 189"/>
+      <path d="M45 109V121 M45 181V188 M168 109V124 M168 182V193 M291 109V121 M291 181V193"/>
     </g>
     <g fill="white" stroke-width="3">
       <path d="M92 61H108L117 70V95H92Z M108 61V70H117 M99 78H110 M99 86H107"/>
@@ -108,50 +106,64 @@ My research aims to **advance intelligent agent systems by making them knowledge
       <rect x="209" y="208" width="32" height="32" rx="4"/>
       <path d="M217 233V226 M225 233V216 M233 233V221" stroke-width="5" stroke-linecap="butt" stroke="#0073ed"/>
     </g>
-    <g transform="translate(45 78)">
-      <path d="M-24 0V-3A24 21 0 0 1 24-3V4Q24 19 8 19H4"/>
-      <rect x="-18" y="-13" width="36" height="28" rx="11"/>
-      <path d="M-7-2V3 M7-2V3" stroke-width="5"/>
-      <path d="M-24-4V5 M24-4V5 M2 19H5" stroke="#0073ed" stroke-width="7"/>
-    </g>
-    <g transform="translate(168 78)">
-      <rect x="-19" y="-10" width="38" height="28" rx="9"/>
-      <path d="M-7 3V7 M7 3V7" stroke-width="5"/>
-      <path d="M-21-5Q-19-22 0-22Q19-22 21-5Z" fill="#e2f1ff"/>
-      <path d="M0-23V-13 M-25-5H25" stroke="#0073ed" stroke-width="5"/>
-    </g>
-    <g transform="translate(291 78)">
-      <path d="M-22-20L-8-12H8L22-20V2Q22 18 0 18Q-22 18-22 2Z"/>
-      <path d="M-13 1L-7 4 M13 1L7 4" stroke-width="5"/>
-      <path d="M-3 10H3" stroke="#0073ed"/>
-    </g>
-    <g transform="translate(45 151)">
-      <rect x="-23" y="-17" width="46" height="35" rx="6"/>
-      <circle cx="-10" cy="-2" r="7" stroke="#0073ed"/><circle cx="10" cy="-2" r="7" stroke="#0073ed"/>
-      <path d="M-3-2H3 M-4 10H4"/>
-    </g>
-    <g transform="translate(291 151)">
-      <path d="M-23-5Q-23-23 0-23Q23-23 23-5Q23 10 0 10Q-23 10-23-5Z"/>
-      <rect x="-16" y="-14" width="32" height="16" rx="8" fill="#25272a"/>
-      <path d="M-7-8V-4 M7-8V-4" stroke="white" stroke-width="4"/>
-      <path d="M-22 25Q-21 14-9 14L0 21L9 14Q21 14 22 25"/>
-      <path d="M0 20V26" stroke="#0073ed" stroke-width="6"/>
-    </g>
-    <g transform="translate(45 224)">
-      <circle r="20"/><path d="M-25-4V4 M25-4V4" stroke-width="5"/>
-      <circle r="11" fill="#0073ed" stroke="none"/><circle cx="3" cy="-3" r="3" fill="white" stroke="none"/>
-    </g>
-    <g transform="translate(168 224)">
-      <path d="M-12-10L-18-21 M12-10L18-21"/>
-      <path d="M-18-21H-18.1 M18-21H18.1" stroke="#0073ed" stroke-width="8"/>
-      <rect x="-23" y="-11" width="46" height="31" rx="11"/>
-      <path d="M-11 1V4 M11 1V4" stroke-width="5"/>
-      <path d="M-5 10Q0 15 5 10"/>
-    </g>
-    <g transform="translate(291 224)">
-      <path d="M-21 5L-15-14H15L21 5L14 19H-14Z"/>
-      <path d="M-14-14H14 M-9 11H9" stroke="#0073ed" stroke-width="5"/>
-      <path d="M-10-2H-5 M5-2H10" stroke-width="5"/>
+    <g fill="#25272a" stroke="none">
+      <g transform="translate(45 78)">
+        <title>Doctor</title>
+        <circle cx="-5" cy="-10" r="11"/>
+        <path d="M-25 21Q-25 5-5 5Q15 5 15 21Z"/>
+        <path d="M-13 6V12Q-13 17-8 17Q-3 17-3 12V6" fill="none" stroke="white" stroke-width="3"/>
+        <path d="M18-17V-3 M11-10H25" stroke="#0073ed" stroke-width="6" stroke-linecap="butt"/>
+      </g>
+      <g transform="translate(168 78)">
+        <title>Teacher</title>
+        <rect x="-5" y="-19" width="32" height="25" rx="2" fill="none" stroke="#0073ed" stroke-width="4"/>
+        <circle cx="-15" cy="-5" r="11" stroke="white" stroke-width="3"/>
+        <path d="M-29 21Q-29 8-15 8Q-1 8-1 21Z"/>
+        <path d="M-6 14L14-8" stroke="#25272a" stroke-width="4"/>
+      </g>
+      <g transform="translate(291 78)">
+        <title>Construction engineer</title>
+        <circle cy="-8" r="11"/>
+        <path d="M-21 21Q-20 6 0 6Q20 6 21 21Z"/>
+        <path d="M-14-11Q-14-23 0-23Q14-23 14-11Z" fill="#0073ed"/>
+        <path d="M-17-10H17" stroke="#0073ed" stroke-width="5"/>
+        <path d="M0-23V-16" stroke="white" stroke-width="3"/>
+      </g>
+      <g transform="translate(45 151)">
+        <title>Photographer</title>
+        <circle cy="-11" r="11"/>
+        <path d="M-23 20Q-22 5 0 5Q22 5 23 20Z"/>
+        <rect x="-15" y="4" width="30" height="19" rx="4" fill="#0073ed" stroke="white" stroke-width="3"/>
+        <circle cy="13.5" r="4.5" fill="none" stroke="white" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(291 151)">
+        <title>Project manager</title>
+        <circle cy="-11" r="11"/>
+        <path d="M-22 21Q-22 8-9 5L0 20L9 5Q22 8 22 21Z"/>
+        <path d="M-4 5H4L2 10L4 18L0 22L-4 18L-2 10Z" fill="#0073ed"/>
+      </g>
+      <g transform="translate(45 224)">
+        <title>Chef</title>
+        <circle cy="-3" r="10"/>
+        <path d="M-20 22Q-18 10 0 10Q18 10 20 22Z"/>
+        <path d="M-11-8V-12C-23-15-16-26-8-22Q0-32 8-22C16-26 23-15 11-12V-8Z" fill="white" stroke="#0073ed" stroke-width="3.5"/>
+      </g>
+      <g transform="translate(168 224)">
+        <title>Programmer</title>
+        <circle cy="-12" r="10"/>
+        <path d="M-24 16Q-22 2 0 2Q22 2 24 16Z"/>
+        <rect x="-17" y="2" width="34" height="21" rx="3" fill="#0073ed" stroke="white" stroke-width="3"/>
+        <path d="M-4 9L-9 13L-4 17 M4 9L9 13L4 17" stroke="white" fill="none" stroke-width="2.5"/>
+        <path d="M-20 23H20" stroke="#0073ed" stroke-width="3"/>
+      </g>
+      <g transform="translate(291 224)">
+        <title>Scientist</title>
+        <circle cx="-7" cy="-10" r="11"/>
+        <path d="M-26 21Q-26 5-7 5Q12 5 12 21Z"/>
+        <path d="M12-6V3L3 20H28L19 3V-6" fill="white" stroke="white" stroke-width="8"/>
+        <path d="M12-6V3L3 20H28L19 3V-6 M9-6H22" fill="none" stroke="#0073ed" stroke-width="3.5"/>
+        <path d="M8 12H23L27 20H4Z" fill="#0073ed"/>
+      </g>
     </g>
     <path d="M326 151H353 M345 143L353 151L345 159" stroke="#0073ed" stroke-width="5" pathLength="1" class="pub-trace"/>
     <path d="M366 125L411 104L456 125V177L411 199L366 177Z M366 125L411 147L456 125 M411 147V199"/>
